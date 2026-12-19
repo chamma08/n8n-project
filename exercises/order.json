@@ -1,0 +1,25 @@
+{
+  "customer": {
+    "name": "John Doe",
+    "email": "john.doe@example.com"
+  },
+  "products": [
+    {
+      "name": "Product A",
+      "price": 100,
+      "quantity": 1
+    },
+    {
+      "name": "Product B",
+      "price": 100,
+      "quantity": 1
+    },
+    {
+      "name": "Product C",
+      "price": 100,
+      "quantity": 1
+    }
+  ],
+
+  "total": 300
+}
